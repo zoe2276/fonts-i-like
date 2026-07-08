@@ -1,0 +1,31 @@
+/*
+  All credit to blobject!
+  https://github.com/blobject/agave
+*/
+
+@font-face{
+    font-family: "Agave";
+    src: url("https://github.com/zoe2276/fonts-i-like/blob/main/Agave/Agave-Regular.ttf");
+    src: url("https://github.com/zoe2276/fonts-i-like/blob/main/Agave/Agave-Regular.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face{
+    font-family: "Agave";
+    src: url("https://github.com/zoe2276/fonts-i-like/blob/main/Agave/Agave-Bold.ttf");
+    src: url("https://github.com/zoe2276/fonts-i-like/blob/main/Agave/Agave-Bold.ttf") format("truetype");
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face{
+    font-family: "Agave";
+    src: url("https://github.com/zoe2276/fonts-i-like/blob/main/Agave/dev/Agave-Italic.ttf");
+    src: url("https://github.com/zoe2276/fonts-i-like/blob/main/Agave/dev/Agave-Italic.ttf") format("truetype");
+    font-weight: normal;
+    font-style: italic;
+    font-display: swap;
+}
